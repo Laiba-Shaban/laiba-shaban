@@ -24,7 +24,6 @@ Dedicated to building robust applications, optimizing data structures & algorith
 ---
 
 ### 📊 GitHub Analytics
-
 <p align="left">
   <img src="https://github-readme-stats.vercel.app/api?username=Laiba-Shaban&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats" height="180"/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Laiba-Shaban&layout=compact&theme=radical&hide_border=true" alt="Top Languages" height="180"/>
